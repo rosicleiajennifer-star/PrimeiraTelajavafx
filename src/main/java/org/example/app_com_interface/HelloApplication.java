@@ -1,10 +1,15 @@
 package org.example.app_com_interface;
 
+import atlantafx.base.theme.NordDark;
+import atlantafx.base.theme.PrimerDark;
+import atlantafx.base.theme.PrimerLight;
+import atlantafx.base.theme.Styles;
 import javafx.application.Application;
 import javafx.fxml.FXMLLoader;
 import javafx.scene.Scene;
 import javafx.stage.Stage;
 
+import java.awt.*;
 import java.io.IOException;
 
 public class HelloApplication extends Application {
@@ -14,6 +19,28 @@ public class HelloApplication extends Application {
     @Override
     public void start(Stage stage) throws IOException {
         primaryStage = stage;
+
+
+        Application.setUserAgentStylesheet(new NordDark().getUserAgentStylesheet());
+
+
+
+
+
+        var smallBtn = new Button("Small");
+
+
+
+        var accentBtn = new Button("Accent");
+;
+
+
+
+
+
+
+
+
 
         // Carrega a tela inicial (login.fxml)
         trocadorDeTelas("hello-view.fxml");
