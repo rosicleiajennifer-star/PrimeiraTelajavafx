@@ -1,0 +1,258 @@
+.btn-primario {
+    -fxbackground-color: #4f46e5;
+    -fx-text-fill: white;
+    -fx-background-radius: 8px ;
+    -fx-font-weihgt: bold;
+
+}
+.btn-primario:hover {
+    -fx-background-color: #4338ca;
+}
+
+.button {
+    /* Gradiente Linear: use linear-gradient ou a sintaxe específica do FX */
+    -fx-background-color: linear-gradient(from 0% 0% to 100% 100%, #6366f1 0%, #ec4899 100%);
+
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold; /* JavaFX usa palavras-chave ou números limitados */
+
+    -fx-padding: 12 28 12 28; /* Top Right Bottom Left */
+
+    -fx-background-radius: 8px;
+    -fx-border-radius: 8px;
+
+    /* Box Shadow no JavaFX é feito via Effect (DropShadow) */
+    -fx-effect: dropshadow(three-pass-box, rgba(99, 102, 241, 0.35), 15, 0, 0, 4);
+
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: linear-gradient(from 0% 0% to 100% 100%, #4f46e5 0%, #db2777 100%);
+
+    /* Aumentando a sombra no hover */
+    -fx-effect: dropshadow(three-pass-box, rgba(99, 102, 241, 0.45), 20, 0, 0, 6);
+}
+
+
+.button {
+    /* Gradiente 0deg (baixo para cima) */
+    -fx-background-color: linear-gradient(to top, #6366f1, #ec4899);
+
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+
+    -fx-padding: 12 28 12 28;
+    -fx-background-radius: 8px;
+
+    /* Box Shadow (Efeito de elevação) */
+    -fx-effect: dropshadow(three-pass-box, rgba(99, 102, 241, 0.35), 15, 0, 0, 4);
+
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    /* Gradiente 135deg (diagonal) */
+    -fx-background-color: linear-gradient(from 0% 0% to 100% 100%, #4f46e5, #db2777);
+
+    /* Mudança de tamanho de fonte no hover */
+    -fx-font-size: 16px;
+
+    /* Sombra mais intensa no hover */
+    -fx-effect: dropshadow(three-pass-box, rgba(99, 102, 241, 0.45), 20, 0, 0, 6);
+}
+
+
+.button {
+    /* Fundo e Cor do Texto */
+    -fx-background-color: #ffffff;
+    -fx-text-fill: #1e293b;
+
+    /* Tipografia */
+    -fx-font-size: 16px;
+    -fx-font-weight: bold; /* 600 no CSS geralmente mapeia para bold */
+
+    /* Espaçamento (Padding) */
+    -fx-padding: 12 24 12 24;
+
+    /* Bordas e Arredondamento */
+    -fx-background-radius: 12px;
+    -fx-border-radius: 12px;
+    -fx-border-width: 1px;
+    -fx-border-color: #e2e8f0;
+
+    /* Sombra Suave (Box Shadow) */
+    -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.08), 16, 0, 0, 4);
+
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: #f8fafc;
+    -fx-text-fill: #0f172a;
+    -fx-border-color: #cbd5e1;
+
+    /* Sombra mais profunda no hover */
+    -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.12), 20, 0, 0, 6);
+}
+
+
+.button {
+    /* Fundo e Texto */
+    -fx-background-color: #ffffff;
+    -fx-text-fill: #334155;
+
+    /* Tipografia */
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+
+    /* Espaçamento */
+    -fx-padding: 12 24 12 24;
+
+    /* Bordas e Arredondamento */
+    -fx-background-radius: 8px; /* Arredonda o preenchimento */
+    -fx-border-radius: 8px;     /* Arredonda a borda */
+    -fx-border-width: 1px;
+    -fx-border-color: #e2e8f0;
+
+    /* Sombra Inicial (0px 1px 3px) */
+    -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.1), 3, 0, 0, 1);
+
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-text-fill: #1e293b;
+
+    /* Sombra Elevada no Hover (0px 8px 24px) */
+    /* No FX, aumentamos o raio (blur) e o offsetY */
+    -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.15), 24, 0, 0, 8);
+}
+
+.button {
+    /* Fundo e Cor do Texto */
+    -fx-background-color: #ffffff;
+    -fx-text-fill: #1e293b;
+
+    /* Tipografia (Peso 400 = normal) */
+    -fx-font-size: 16px;
+    -fx-font-weight: normal;
+
+    /* Espaçamento Interno */
+    -fx-padding: 12 24 12 24;
+
+    /* Bordas e Arredondamento */
+    /* Dica: definimos o insets como 0 para evitar o estilo padrão do JavaFX */
+    -fx-background-insets: 0;
+    -fx-background-radius: 12px;
+    -fx-border-radius: 12px;
+    -fx-border-width: 1px;
+    -fx-border-color: #e2e8f0;
+
+    /* Sombra Suave */
+    -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.08), 16, 0, 0, 4);
+
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: #f8fafc;
+    -fx-text-fill: #0f172a;
+
+    /* Tipografia (Peso 600 = bold no FX) */
+    -fx-font-weight: bold;
+
+    /* Borda mais escura no Hover */
+    -fx-border-color: #cbd5e1;
+
+    /* Sombra mais profunda no hover */
+    -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.12), 20, 0, 0, 6);
+}
+
+.button {
+    /* Fundo e Cor do Texto */
+    -fx-background-color: #ffffff;
+    -fx-text-fill: #334155;
+
+    /* Tipografia (400) */
+    -fx-font-size: 16px;
+    -fx-font-weight: normal;
+
+    /* Padding Inicial: 6px 17px */
+    -fx-padding: 6 17 6 17;
+
+    /* Bordas e Arredondamento */
+    -fx-background-insets: 0;
+    -fx-background-radius: 8px;
+    -fx-border-radius: 8px;
+    -fx-border-width: 1px;
+    -fx-border-color: #e2e8f0;
+
+    /* Sombra Sutil (0px 1px 3px) */
+    -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.1), 3, 0, 0, 1);
+
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-text-fill: #1e293b;
+
+    /* Tipografia no Hover (600) */
+    -fx-font-weight: bold;
+
+    /* Novo Padding no Hover: 12px 24px */
+    /* ATENÇÃO: Isso fará o botão crescer fisicamente */
+    -fx-padding: 12 24 12 24;
+
+    /* Sombra Elevada (0px 8px 24px) */
+    -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.15), 24, 0, 0, 8);
+}
+.input-wrapper {
+    /* No JavaFX, o wrapper seria um StackPane ou HBox */
+    -fx-alignment: center-left;
+}
+
+.custom-input {
+    -fx-pref-width: 356px;
+    -fx-font-family: "System"; /* Ou o nome da sua fonte */
+    -fx-font-size: 14px;
+
+    /* Padding: Top Right Bottom Left */
+    /* Note que o Left é maior (42px) para dar espaço ao ícone */
+    -fx-padding: 10 14 10 42;
+
+    -fx-background-radius: 8px;
+    -fx-border-radius: 8px;
+
+    -fx-background-color: #ffffff;
+    -fx-text-fill: #111827;
+
+    -fx-border-width: 1px;
+    -fx-border-color: #d1d5db;
+
+    /* Remove a linha azul padrão do JavaFX (focus-traversal) */
+    -fx-background-insets: 0;
+}
+
+/* Estado de Foco */
+.custom-input:focused {
+    -fx-border-color: #3b82f6;
+    /* Simulação do Ring (box-shadow) usando dropshadow */
+    -fx-effect: dropshadow(three-pass-box, rgba(59, 130, 246, 0.35), 4, 0, 0, 0);
+}
+
+/* Cor do Placeholder (Prompt Text) */
+.custom-input .text {
+    /* Estilo do texto interno */
+}
+.custom-input:empty .text {
+    -fx-fill: #9ca3af;
+}
+
+/* O ícone à esquerda */
+.icon-left {
+    -fx-fill: #6b7280;
+    /* No JavaFX, o ícone geralmente é um nó SVGPath ou FontIcon */
+}
