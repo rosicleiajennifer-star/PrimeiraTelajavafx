@@ -8,7 +8,7 @@ import java.sql.SQLException;
 public class LoginDAO {
 
     public boolean autenticar(String nomeDigitado, String senhaDigitada) {
-        String sql = "SELECT senha FROM usuarios WHERE nome_usuario = ?";
+        String sql = "SELECT senha FROM usuarios WHERE nome= ?";
 
         try (
                 Connection conn = Databaseconfig.getConnection();

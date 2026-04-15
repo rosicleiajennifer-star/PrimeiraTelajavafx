@@ -256,3 +256,16 @@
     -fx-fill: #6b7280;
     /* No JavaFX, o ícone geralmente é um nó SVGPath ou FontIcon */
 }
+
+
+.login-box button {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: bold;
+}

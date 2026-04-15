@@ -8,16 +8,19 @@
    <center>
       <VBox alignment="CENTER" prefHeight="200.0" prefWidth="100.0" spacing="20.0" BorderPane.alignment="CENTER">
          <children>
-            <TextField prefHeight="42.0" prefWidth="80.0" styleClass="custom-input" text="LOGIN">
+            <TextField cache="true" cacheHint="QUALITY" prefHeight="42.0" prefWidth="80.0" styleClass="custom-input" text="LOGIN">
                <VBox.margin>
-                  <Insets left="150.0" right="170.0" />
+                  <Insets left="120.0" right="170.0" />
                </VBox.margin>
+               <opaqueInsets>
+                  <Insets />
+               </opaqueInsets>
             </TextField>
-            <TextField promptText="Usuário">
+            <TextField fx:id="txtUsuario" promptText="Usuário">
                <VBox.margin>
                   <Insets left="100.0" right="100.0" />
                </VBox.margin></TextField>
-            <PasswordField promptText="Senha">
+            <PasswordField fx:id="txtSenha" promptText="Senha">
                <VBox.margin>
                   <Insets left="100.0" right="100.0" />
                </VBox.margin></PasswordField>
@@ -32,7 +35,8 @@
                   <Hyperlink onAction="#irparaTelacadastro" text="Criar conta" />
                </children>
             </HBox>
-            <Button mnemonicParsing="false" styleClass="button" text="Button" />
+            <Button mnemonicParsing="false" onAction="#onButtonLoginClick" styleClass="button" text="Button" />
+            <Label fx:id="labelLogin" />
          </children>
       </VBox>
    </center>

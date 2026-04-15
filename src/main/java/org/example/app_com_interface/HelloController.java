@@ -1,11 +1,11 @@
 package org.example.app_com_interface;
 
 import javafx.fxml.FXML;
+import javafx.scene.control.Button;
 import javafx.scene.control.Label;
 import javafx.scene.control.PasswordField;
+import javafx.scene.control.TextField;
 
-import javax.swing.*;
-import java.awt.*;
 import java.io.IOException;
 
 public class HelloController {
@@ -28,7 +28,7 @@ public class HelloController {
 
             boolean autenticado = usuario.autenticar(usuarioDigitado, senhaDigitada);
             if (autenticado == true) {
-                labelLogin.setText("usuario ou senha incorretos");
+                labelLogin.setText("usuario ou senha correto");
             }
             else {
                 labelLogin.setText("usuario ou senha incorretos");
