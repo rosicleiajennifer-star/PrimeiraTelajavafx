@@ -11,9 +11,20 @@
             <Font name="System Bold" size="13.0" />
          </font></Hyperlink>
       <TextField fx:id="campoUsuario" layoutX="48.0" layoutY="117.0" prefHeight="25.0" prefWidth="86.0" promptText="Usuário" />
-      <PasswordField fx:id="campoSenha" layoutX="47.0" layoutY="160.0" onAction="#onvoltarClick" prefHeight="25.0" prefWidth="86.0" promptText="Senha" />
+      <PasswordField fx:id="campoSenha" layoutX="48.0" layoutY="200.0" onAction="#onvoltarClick" prefHeight="25.0" prefWidth="86.0" promptText="Senha" />
       <PasswordField fx:id="campoConfirmarSenha" layoutX="48.0" layoutY="234.0" onAction="#onvoltarClick" prefHeight="25.0" prefWidth="112.0" promptText="Confirmar Senha" />
       <Button fx:id="btnVoltar" layoutX="132.0" layoutY="315.0" mnemonicParsing="false" onAction="#onvoltarClick" prefHeight="25.0" prefWidth="86.0" text="Voltar" />
       <Button fx:id="btnCriarConta" layoutX="359.0" layoutY="315.0" mnemonicParsing="false" onAction="#oncadastrarClick" prefHeight="25.0" prefWidth="76.0" text="Criar Conta" />
+      <TextField fx:id="campoEmail" layoutX="48.0" layoutY="156.0" prefHeight="25.0" prefWidth="86.0" promptText="Email" />
    </children>
 </AnchorPane>
+
+
+        import org.mindrot.jbcrypt.BCrypt;
+        // Senha vinda do formulário de cadastro
+        String senhaPura = "minhaSenha123";
+
+        // Gera o hash com um "salt" aleatório (o padrão é 10 rounds)
+        String senhaCriptografada = BCrypt.hashpw(senhaPura, BCrypt.gensalt());
+
+        // Agora salve a variável 'senhaCriptografada' no seu banco de dados

@@ -34,4 +34,25 @@ public class LoginDAO {
     }
 
 
+    / Senha que o usuário digitou no login
+    String senhaDigitada = "minhaSenha123";
+
+    // 'senhaDoBanco' é o hash que você recuperou do banco de dados
+    String senhaDoBanco = "$2a$10$7...exemplo...hash";
+
+if (BCrypt.checkpw(senhaDigitada, senhaDoBanco)) {
+        System.out.println("Senha correta! Acesso permitido.");
+    } else {
+        System.out.println("Senha incorreta.");
+    }
+
+
+
+
+
+
+
+
+
+
 }

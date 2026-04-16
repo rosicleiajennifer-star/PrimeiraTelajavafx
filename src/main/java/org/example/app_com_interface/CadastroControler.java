@@ -10,7 +10,7 @@ public class CadastroControler {
         @FXML
         TextField campoUsuario;
         @FXML
-        TextField campoMatricula;
+        TextField campoEmail;
         @FXML
         PasswordField campoSenha;
         @FXML
@@ -30,15 +30,16 @@ public class CadastroControler {
         @FXML
         public void oncadastrarClick(){
 
-          // 1 le os valores digitados nos campos da tela
+          // 1. le os valores digitados nos campos da tela
           // getText ()   retorna o conteudo atual do campo como string
           String usuario = campoUsuario.getText();
+          String email = campoEmail.getText();
           String senha = campoSenha.getText();
           String confirmarSenha = campoConfirmarSenha.getText();
 
           // 2. validacao basica: verifica se algum campo esta vazio
                 // isblank() retorna true se a string ftor vazia ou so estiver espacos
-                if (usuario.isBlank() || senha.isBlank() || confirmarSenha.isBlank()){
+                if (usuario.isBlank() || senha.isBlank() || confirmarSenha.isBlank()|| email.isBlank()){
                         // exibe uma janela de aviso para o usuario
                         Alert alerta = new Alert(Alert.AlertType.WARNING);
                         alerta.setTitle("campos obrigatorios");
@@ -50,7 +51,7 @@ public class CadastroControler {
                         return;
                 }
         //verificar se senha e confirmar senha estao corretos
-                if (senha == confirmarSenha){
+                if (!(senha.equals(confirmarSenha))){
                         Alert alerta = new Alert(Alert.AlertType.WARNING);
                         alerta.setTitle("senhas nao conferem");
                         alerta.setHeaderText(null);
@@ -60,5 +61,20 @@ public class CadastroControler {
                 }
 
                 // 3 . cria uma instancia do cadastro
+            // o DAO  é quem sabe como falar com o banco de dados.
+            // o controller  apenas coleta os dados  da tela e os repassa.
+            CadastroDAO dao = new CadastroDAO();
+
+           // 4. chama o metodo de cadastro passando os tres campos
+            // a partir daqui a responsabilidade passa para o logindao
+            dao.cadastrarUsuario(usuario, email, senha);
+
+            //5 informa ao usuario que o cadastro foi realizado
+            Alert sucesso = new Alert(Alert.AlertType.INFORMATION);
+            sucesso.setTitle("cadastro realizado");
+            sucesso.setHeaderText(null);
+            sucesso.setContentText("usuario '" +usuario+ "'cadastro com sucesso");
+            sucesso.showAndWait();
+
         }
     }
